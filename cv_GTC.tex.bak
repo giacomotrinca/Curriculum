@@ -1,0 +1,221 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Wenneker Resume/CV
+% LaTeX Template
+% Version 1.1 (19/6/2016)
+%
+% This template has been downloaded from:
+% http://www.LaTeXTemplates.com
+%
+% Original author:
+% Frits Wenneker (http://www.howtotex.com) with extensive modifications by 
+% Vel (vel@LaTeXTemplates.com)
+%
+% License:
+% CC BY-NC-SA 3.0 (http://creativecommons.org/licenses/by-nc-sa/3.0/
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%----------------------------------------------------------------------------------------
+%	PACKAGES AND OTHER DOCUMENT CONFIGURATIONS
+%----------------------------------------------------------------------------------------
+
+\documentclass[a4paper,12pt]{memoir} % Font and paper size
+\let\svthefootnote\thefootnote
+\textheight 1in
+\input{structure.tex} % Include the file specifying document layout and packages
+
+%----------------------------------------------------------------------------------------
+%	NAME AND CONTACT INFORMATION 
+%----------------------------------------------------------------------------------------
+
+\begin{document}
+
+\cvheading{Giacomo Trinca Cintioli} % Large heading - your name
+
+\cvsubheading{M.Sc.} % Subheading - your occupation/specialization
+
+\begin{minipage}{0.5\textwidth}
+\small
+\url{trincacintioli@gmail.com} \\ % Your email address
+\url{https://github.com/giacomotrinca} \\ % Your URL
+\end{minipage}%
+\hfill
+\begin{minipage}{0.3\textwidth}
+\raggedleft
+\includegraphics[width=0.6\textwidth]{photo_2_mod2.jpg} % Your photo
+\end{minipage}
+
+\Sep
+
+\aboutme{About Me}{Born in Monterotondo in the province of Rome, on 2 April 1994. I am currently a PhD candidate in theoretical physics at the ``Vito Volterra'' Doctoral School of ``Sapienza'' University of Rome, working on optimization problems such as vehicle routing. I have a keen interest in software development, especially with the purpose of solving problems in statistical mechanics, neural networks, and interacting quantum particles.}
+
+\CVSection{Education}
+\CVItem{November 2023 -- present, ``Sapienza'' University of Rome}{Ph.D. in Physics, ``Vito Volterra'' Doctoral School (Scuola di Dottorato ``Vito Volterra''), curriculum in Fisica Matematica e Statistica}{
+\begin{itemize}
+	\item Supervisor: Prof. Federico Ricci-Tersenghi
+	\item Research topic: Optimization problems and vehicle routing. I apply methods from statistical mechanics and Monte Carlo techniques to combinatorial optimization problems.
+\end{itemize}}
+
+\CVItem{2017 -- 2022, ``Sapienza'' University of Rome}{Master's degree in Theoretical Physics, Thesis title: ``Dynamics of disordered statistical mechanics models for random lasers''. Final Grade: 107/110}
+
+\CVItem{2013 -- 2017, ``La Sapienza'' University of Rome}{Bachelor's degree in Physics, Thesis title: ``Simulation of the Ising Model with Kawasaki's Algorithm''. Final Grade: 97/110.}
+
+\CVItem{2008 -- 2013, ``I.T.I.S. Giovanni Lattanzio''}{High school degree ``Liceo Scientifico Tecnologico''. Final Grade: 83/100.}
+
+\Sep % Extra whitespace after the end of a major section
+
+%----------------------------------------------------------------------------------------
+%	EXPERIENCE
+%----------------------------------------------------------------------------------------
+
+\CVSection{Experience}
+
+%------------------------------------------------
+\CVItem{December 2022 -- December 2023, \textit{Research Fellow}, Consiglio Nazionale delle Ricerche, CNR-Nanotec.} 
+ {Project: Analysis and development of application software and support for the Lecce node of the 
+ distributed LifeWatch datacenter, to be carried out within the scope of Project $CIR01\_00028$ 
+ LifeWatchPLUS-LifeWatch, eScience infrastructure for biodiversity and ecosystem research. 
+ Infrastructure strengthening project - Strengthening of human capital.
+\begin{itemize}
+	\item I improved my programming skills: PyTorch and multiprocessing, Monte Carlo simulation
+	and parallel tempering;
+	\item I learned the basics of the TensorFlow library. 
+	\item I improved my bash scripting skills.
+	\item I enhanced my knowledge of MATLAB, including the Parallel Computing and Curve Fitting Toolbox;
+	\item I learned how to solve dynamic systems using Wolfram Mathematica.
+\end{itemize}}
+\CVItem{February 2019 -- September 2019, \textit{Nanophotonics Laboratory traineeship}, La Sapienza University of Rome, Physics Department}{
+Internship thesis title: \textit{On-Demand GaAs Quantum Emitters}. Final Grade: 29/30.}{
+\begin{itemize}
+	\item I learned how to conduct an experiment as a theoretical physicist
+	\item I learned how to present data from a scientific experiment
+	\item I learned to program in MATLAB
+	\item I applied Bayesian statistical inference
+	\item I improved my knowledge of R and C/C++
+	\item I improved my knowledge of LaTeX
+	\item I learned to write scientific reports
+\end{itemize}}
+
+\CVItem{June 2012, \textit{Summer School}, INFN - LNF, Laboratori di Frascati}{
+Project Name: Measurement of electron mass.}
+
+
+\CVSection{General Skills}
+
+\CVItem{\textit{Oral Presentation}}{Thanks to numerous laboratory courses, I learned how to present the data of an experiment and draw theoretical conclusions from it.}
+
+\CVItem{\textit{Scientific Reports}}{During my Bachelor's and Master's degree courses, I learned how to write scientific reports in LaTeX. I also learned and later improved my presentations using the LaTeX ``Beamer'' package.}
+
+\Sep % Extra whitespace after the end of a major section
+
+
+
+%----------------------------------------------------------------------------------------
+%	SKILLS
+%----------------------------------------------------------------------------------------
+
+\CVSection{Software Development Skills}
+
+%------------------------------------------------
+
+\CVItem{Programming}{
+
+\textit{Advanced knowledge} \\
+\begin{tabular}{p{0.2\textwidth} p{0.2\textwidth} p{0.2\textwidth}}
+\bluebullet R &  \bluebullet Shell/Bash & \bluebullet Python\\
+\bluebullet C/C++ &  \bluebullet Matlab & \\
+\end{tabular} \\
+
+\textit{Medium knowledge}\\
+\begin{tabular}{p{0.2\textwidth} p{0.2\textwidth} p{0.2\textwidth}}
+\bluebullet Fortran & \bluebullet Pascal & \bluebullet Mathematica\\
+\bluebullet HTML & \bluebullet CUDA & 
+\end{tabular}
+}
+
+%------------------------------------------------
+
+\CVItem{Computer Software}
+{\begin{tabular}{p{0.2\textwidth} p{0.2\textwidth} p{0.2\textwidth}}
+ \bluebullet{Office} &  \bluebullet iOS & \bluebullet Android\\
+\end{tabular}}
+\begin{itemize}
+	\item Excellent knowledge of the Linux environment.
+	\item Excellent knowledge of the MacOS environment.
+	\item Excellent knowledge of DoS/Windows environment.
+\end{itemize}
+
+
+\Sep
+
+
+
+
+\CVSection{Language Skills}{
+	\CVItem{Mother tongue: \textit{Italian}}{}
+	\CVItem{\textit{English}}{
+		\begin{itemize}
+			\item Listening: \textbf{B2}
+			\item Reading: \textbf{C1}
+			\item Spoken Interaction: \textbf{B1}
+			\item Spoken Production: \textbf{B1}
+			\item Writing: \textbf{C1}
+		\end{itemize}
+
+
+\textit{Levels: A1 and A2: Basic user – B1 and B2: Independent user – C1 and C2: Proficient user}
+}
+}
+%------------------------------------------------
+
+\Sep % Extra whitespace after the end of a major section
+
+%----------------------------------------------------------------------------------------
+%	NEW PAGE DELIMITER
+%	Place this block wherever you would like the content of your CV to go onto the next page
+%----------------------------------------------------------------------------------------
+
+%\clearpage % Start a new page
+
+%\userinformation % Print your information in the left column
+
+%\framebreak % End of the first column
+
+%----------------------------------------------------------------------------------------
+%	AWARDS
+%----------------------------------------------------------------------------------------
+
+%\CVSection{Awards}
+
+%------------------------------------------------
+
+%\CVItem{2010, \textit{Postgraduate Scholarship}, Cornell University}{Awarded to the top student in their final year of a Bachelors degree.}
+
+%------------------------------------------------
+
+%\Sep % Extra whitespace after the end of a major section
+
+%----------------------------------------------------------------------------------------
+%	INTERESTS
+%----------------------------------------------------------------------------------------
+
+\CVSection{Interests}
+
+%------------------------------------------------
+
+\CVItem{Academic}{
+\begin{tabular}{p{0.3\textwidth} p{0.4\textwidth}}
+	\bluebullet{Data analysis} &  \bluebullet Disordered Statistical Mechanics \\
+	\bluebullet Thermodynamics & \bluebullet Quantum Field Theory \\
+	\bluebullet Statistical Field Theory & \bluebullet Non-Linear Waves
+\end{tabular}}
+%------------------------------------------------
+
+\CVItem{Personal}{Playing guitar and piano, chess, tennis, fantasy movies and books, Dungeons \& Dragons.}
+
+%------------------------------------------------
+{\scriptsize I authorise the processing of the personal data contained in this curriculum vitae in accordance with Art. 13 of D. Lgs. 196/2003 and with Art. 13 of EU Regulation 2016/679.}
+
+%----------------------------------------------------------------------------------------
+
+\end{document}
