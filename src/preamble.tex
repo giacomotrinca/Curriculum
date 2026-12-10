@@ -1,0 +1,129 @@
+%----------------------------------------------------------------------------------------
+%  Shared layout for both builds.
+%  Body: XCharter.  Headings and dates: Helvetica.  Paper: A4.
+%----------------------------------------------------------------------------------------
+
+\usepackage[english]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+
+\usepackage[scaled=0.92]{helvet}
+\usepackage{XCharter}
+
+\usepackage[top=1.55cm,bottom=1.55cm,left=2.1cm,right=2.1cm]{geometry}
+
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{microtype}
+\usepackage{needspace}
+\usepackage{lastpage}
+\usepackage{fancyhdr}
+\usepackage[hidelinks]{hyperref}
+
+\graphicspath{{../assets/}}
+
+%----------------------------------------------------------------------------------------
+%  Palette
+%----------------------------------------------------------------------------------------
+
+\definecolor{ink}{HTML}{14181D}
+\definecolor{accent}{HTML}{9E3B2F}
+\definecolor{muted}{HTML}{5C6672}
+\definecolor{hairline}{HTML}{C9C2B2}
+
+\color{ink}
+
+%----------------------------------------------------------------------------------------
+%  Global spacing
+%----------------------------------------------------------------------------------------
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\raggedbottom
+\urlstyle{same}
+
+\newlength{\secspace}\setlength{\secspace}{1.05em}
+\newlength{\entryspace}\setlength{\entryspace}{0.60em}
+\newlength{\skillspace}\setlength{\skillspace}{0.42em}
+
+%----------------------------------------------------------------------------------------
+%  Switches, set by each driver
+%----------------------------------------------------------------------------------------
+
+\newif\ifacademic
+\newif\ifwithphoto
+
+%----------------------------------------------------------------------------------------
+%  Commands
+%----------------------------------------------------------------------------------------
+
+% Section heading: hairline, then a sans label.
+\newcommand{\cvsection}[1]{%
+  \Needspace{5\baselineskip}%
+  \par\vspace{\secspace}%
+  {\color{hairline}\rule{\linewidth}{0.5pt}}\par\vspace{0.30em}%
+  {\large\sffamily\bfseries\color{ink}\MakeUppercase{#1}}\par\vspace{0.30em}%
+}
+
+% \entry{date}{role or degree}{organisation}{body}
+% tabularx keeps a long title from hyphenating under the date.
+\newcommand{\entry}[4]{%
+  \Needspace{4\baselineskip}%
+  \par\vspace{\entryspace}%
+  \noindent
+  \begin{tabularx}{\linewidth}[t]{@{}>{\raggedright\arraybackslash}X@{\hspace{1em}}r@{}}
+    {\sffamily\bfseries\hyphenpenalty=10000\exhyphenpenalty=10000 #2} &
+    {\small\sffamily\color{muted}#1}
+  \end{tabularx}\par
+  \vspace{0.05em}%
+  {\small\sffamily\color{accent}#3}\par
+  \vspace{0.15em}%
+  #4\par
+}
+
+% Compact list used inside entries.
+\setlist[itemize]{leftmargin=1.1em,labelsep=0.5em,itemsep=0.05em,topsep=0.15em,parsep=0pt}
+\renewcommand{\labelitemi}{\textcolor{accent}{\scriptsize$\bullet$}}
+\newenvironment{points}{%
+  \vspace{0.20em}\small\begin{itemize}%
+}{%
+  \end{itemize}%
+}
+
+% Label/value row. A hanging indent keeps wrapped values under the value column,
+% while extraction still reads "Label: value" in order.
+\newcommand{\skillrow}[2]{%
+  \par\vspace{\skillspace}%
+  \noindent\hangindent=8.6em\hangafter=1\raggedright
+  {\small\sffamily\bfseries\color{muted}#1:}\hspace{0.5em}{\small #2}\par
+}
+
+% Compact education row for the industry build.
+\newcommand{\edurow}[4]{%
+  \par\vspace{0.30em}%
+  {\sffamily\bfseries #2}, {\small\sffamily\color{accent}#3}\hfill
+  {\small\sffamily\color{muted}#1}\par
+  {\small #4}\par
+}
+
+% Contact link that disappears when the value is empty.
+\newcommand{\contact}[2]{%
+  \if\relax\detokenize{#1}\relax #2\else\href{#1}{#2}\fi
+}
+
+% Legal note, one definition for both builds.
+\newcommand{\cvlegal}{%
+  {\scriptsize\color{muted} I authorise the processing of the personal data in this
+  curriculum vitae under Art.\ 13 of D.\ Lgs.\ 196/2003 and Art.\ 13 of EU Regulation
+  2016/679.}%
+}
+
+\AtBeginDocument{\hypersetup{
+  pdftitle={\CVName\space -- Curriculum Vitae},
+  pdfauthor={\CVName},
+  pdfsubject={Curriculum Vitae},
+  pdfkeywords={theoretical physics, statistical mechanics, disordered systems, optimisation, Monte Carlo}
+}}

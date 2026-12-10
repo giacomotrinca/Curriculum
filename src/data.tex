@@ -1,0 +1,23 @@
+% Single source of truth for identity. Change here, both builds follow.
+
+\newcommand{\CVName}{Giacomo Trinca Cintioli}
+\newcommand{\CVRole}{PhD candidate in theoretical physics}
+\newcommand{\CVEmail}{trincacintioli@gmail.com}
+\newcommand{\CVGithub}{github.com/giacomotrinca}
+\newcommand{\CVLinkedin}{linkedin.com/in/giacomo-trinca-cintioli-891a12135}
+\newcommand{\CVLocation}{Rome, Italy}
+
+% Two short lines beside the portrait, one line when the width is free.
+\newcommand{\CVContactLine}{%
+  \ifwithphoto
+    \contact{mailto:\CVEmail}{\CVEmail}%
+    \ \textcolor{muted}{|}\ \CVLocation\par
+    \contact{https://\CVGithub}{\CVGithub}%
+    \ \textcolor{muted}{|}\ \contact{https://www.\CVLinkedin}{\CVLinkedin}%
+  \else
+    \contact{mailto:\CVEmail}{\CVEmail}%
+    \ \textcolor{muted}{|}\ \contact{https://\CVGithub}{\CVGithub}%
+    \ \textcolor{muted}{|}\ \contact{https://www.\CVLinkedin}{\CVLinkedin}%
+    \ \textcolor{muted}{|}\ \CVLocation
+  \fi
+}

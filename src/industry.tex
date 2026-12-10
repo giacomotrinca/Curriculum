@@ -1,0 +1,37 @@
+% Industry build: one page, ATS-safe, no portrait, no tables.
+% Skills sit before experience because a recruiter scans for tools first.
+
+\DocumentMetadata{pdfstandard=A-2b,lang=en-GB}
+
+\documentclass[10pt,a4paper]{article}
+
+\input{preamble.tex}
+\input{data.tex}
+
+\academicfalse
+\withphototrue
+
+\setlength{\secspace}{0.85em}
+\setlength{\entryspace}{0.45em}
+\setlength{\skillspace}{0.26em}
+\geometry{top=1.25cm,bottom=1.15cm,left=2.0cm,right=2.0cm}
+
+\renewcommand{\CVRole}{Scientific software for simulation and optimisation}
+\pagestyle{empty}
+
+\begin{document}
+
+\input{sections/header.tex}
+
+\cvsection{Profile}
+\input{sections/profile.tex}
+
+\input{sections/skills.tex}
+\input{sections/experience.tex}
+\input{sections/education.tex}
+\input{sections/interests.tex}
+
+\vfill
+\cvlegal
+
+\end{document}

@@ -1,4 +1,5 @@
-# LaTeX build artifacts
+# LaTeX intermediate files
+build/
 *.aux
 *.log
 *.out
