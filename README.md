@@ -15,24 +15,25 @@
 <img src="assets/photo.jpg" width="118" align="right" alt="Portrait of Giacomo Trinca Cintioli">
 
 I study combinatorial optimisation with methods from statistical mechanics. My PhD asks
-which features of a vehicle-routing instance make it hard, using parallel-tempering Monte
-Carlo on GPU. Before that came random-laser models and research software at CNR-Nanotec.
+which features of a vehicle-routing instance make it hard, using a parallel-tempering
+sampler written in C++. Before that came random-laser models and research software at
+CNR-Nanotec.
 
 ## Research
 
 **Statistical mechanics of hard optimisation problems** · PhD, November 2023 to present · Sapienza University of Rome  
 Supervisor: Prof. Federico Ricci-Tersenghi
 
-Parallel tempering applied directly to vehicle-routing instances. I ask which structural
-features make an instance hard, rather than how large it is, and compare instances of
-different structure with the sampler running on GPU.
+A parallel-tempering sampler written in C++, applied directly to vehicle-routing
+instances. I ask which structural features make an instance hard, rather than how large it
+is, and compare instances of different structure.
 
 **Dynamics of disordered statistical mechanics models for random lasers** · MSc thesis, 2022  
-I studied how disorder and mode interaction shape random-laser emission, using the dynamics
-of the statistical-mechanics models for these lasers.
+I studied how disorder and mode interaction shape random-laser emission, using CUDA
+simulations of the dynamics of the statistical-mechanics models for these lasers.
 
 **Simulation of the Ising Model with Kawasaki's Algorithm** · BSc thesis, 2017  
-Simulated the two-dimensional Ising model under Kawasaki exchange dynamics.
+Simulated the two-dimensional Ising model under Kawasaki exchange dynamics, in C.
 
 ## Experience
 
