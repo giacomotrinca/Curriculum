@@ -29,7 +29,7 @@ different structure with the sampler running on GPU.
 
 **Dynamics of disordered statistical mechanics models for random lasers** · MSc thesis, 2022  
 I studied how disorder and mode interaction shape random-laser emission, using the dynamics
-of the statistical-mechanics models that describe it.
+of the statistical-mechanics models for these lasers.
 
 **Simulation of the Ising Model with Kawasaki's Algorithm** · BSc thesis, 2017  
 Simulated the two-dimensional Ising model under Kawasaki exchange dynamics.
@@ -73,5 +73,5 @@ Nanophotonics group.
 - [Academic CV](dist/cv-academic.pdf), two pages, for universities and research institutes
 - [Industry resume](dist/cv-industry.pdf), one page, ATS-safe
 
-Both are built from the LaTeX sources in [`src/`](src/) with `./scripts/build.sh`. The text
-lives in one place; the two builds only change what each audience needs.
+Both are built from [`src/`](src/) with `./scripts/build.sh`. The text lives in one place;
+each build changes only what its audience needs.
